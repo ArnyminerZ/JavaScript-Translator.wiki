@@ -12,6 +12,6 @@ This must be a dictionary with keys representing the language code, and the valu
 
 The key must also match the name of the JSON file saved in the set [Language Folder Path](#languageFolderPath).
 
-*Note: If you want to be able to use the detectLanguage() function, you must use the ISO language code. You can check the [Mozilla Docs](https://developer.mozilla.org/es/docs/Web/API/NavigatorLanguage/language) for reference.*
+*Note: If you want to be able to use the [detectLanguage()](https://github.com/ArnyminerZ/JavaScript-Translator/wiki/detectLanguage) function, you must use the ISO language code. You can check the [Mozilla Docs](https://developer.mozilla.org/es/docs/Web/API/NavigatorLanguage/language) for reference.*
 ### languageFolderPath
 The path where all the JSON language files should be. Normally `/lang`.
